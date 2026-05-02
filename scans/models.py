@@ -1,4 +1,4 @@
-from django.db import models
+        from django.db import models
 from farms.models import Farm
 
 class Scan(models.Model):

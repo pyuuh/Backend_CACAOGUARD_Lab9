@@ -126,3 +126,9 @@ SIMPLE_JWT = {
     'BLACKLIST_AFTER_ROTATION': True,
     'AUTH_HEADER_TYPES': ('Bearer',),
 }
+
+# CORS Configuration for Lab 9
+CORS_ALLOW_ALL_ORIGINS = True   # Allows all frontend origins (web & mobile)
+
+# Allow credentials (needed for token-based auth from frontend)
+CORS_ALLOW_CREDENTIALS = True
